@@ -1,0 +1,175 @@
+
+body{
+    background-color: white;
+    color: black;
+}
+
+.profile-container{
+    padding: 4rem;
+}
+
+.profile-main-title {
+    font-size: 3rem;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.profile-name{
+    color: #1b3161;
+    font-size: 1.7rem;
+    margin-bottom: 0.7rem;
+}
+
+.profile-header-card{
+    background-color: #f0f4f8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-picture{
+    width:120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #6a89cc;
+    flex-shrink: 0;
+    
+}
+
+.card-body-actions{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    margin-left: auto;
+    padding-top: 10px;
+}
+
+.btn-action-full{
+    width: 100%;
+    max-width: 180px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+}
+
+.btn-edit-profile,
+.btn-delete-profile{
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+}
+
+.btn-edit-profile:hover{
+    background-color: #1b3161;
+    border-color: #1b3161;
+    color: white;
+    box-shadow: 0 2px 8px rgba(106, 137, 204, 0.4);
+}
+
+.btn-delete-profile:hover{
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+    box-shadow: 0 2px 8px rgba(220, 53, 69, 0.4);
+}
+
+.campaigns-section{
+    margin-top: 4rem;
+}
+
+.campaigns-updates-title{
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.campaigns-card-link{
+    color: #1b3161;
+    text-decoration: none;
+}
+
+.campaigns-card-link:hover{
+    text-decoration: underline;
+}
+
+.campaigns-card{
+    border: 1px solid #eee;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.campaigns-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.campaigns-img{
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.campaigns-card-body{
+    padding: 1.25rem;
+}
+
+.campaigns-card .btn-primary{
+    background-color: #6a89cc;
+    color: white;
+    border: 2px solid #6a89cc;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.campaigns-card .btn-primary:hover{
+    background-color: #1b3161;
+    color: white;
+    transform: scale(1.05);
+    border-color: #1b3161;
+}
+
+.btn-success,
+.btn-edit-profile{
+    background-color: #6a89cc;
+    border-color: #6a89cc;
+}
+
+.btn-success:hover{
+    background-color: #1b3161;
+    border-color: #1b3161;
+}
+
+@media (max-width: 768px){
+    .d-flex.align-items-start{
+        flex-direction: column;
+        align-items: center;
+    }
+    .profile-info {
+        margin-left: 0;
+        margin-top: 1rem;
+        text-align: center;
+
+    }
+
+    .btn-edit-profile,
+    .card-body-actions form button{
+        width: 100%;
+    }
+
+    .profile-picture{
+        margin-bottom: 1rem;
+    }
+
+    .campaigns-card{
+        margin-bottom: 1.5rem;
+    }
+}

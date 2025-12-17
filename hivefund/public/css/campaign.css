@@ -1,0 +1,126 @@
+
+
+.campaign-page {
+    padding: 4rem;
+}
+
+#campaign-image-gallery .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+.raised {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.goal {
+    font-size: 1.5rem;
+}
+
+.current-raised {
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+.campaign-title {
+    font-size: 3rem;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.campaign-page .d-grid button {
+    padding: 1rem 1.5rem;
+    font-size: 1.25rem;
+}
+
+.campaign-updates-title, .comments-title, .description-title, .campaign-creator-title {
+    font-weight: bold;
+}
+
+.campaign-page .update-images-slider {
+    scroll-snap-type: x mandatory;
+}
+.campaign-page .update-images-slider img {
+    height: 200px;
+    width: 280px;
+    object-fit: cover;
+    flex: 0 0 auto;
+    object-fit: cover;
+    scroll-snap-align: start;
+}
+
+#back-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: none;
+    z-index: 1000;
+    font-size: 1rem;
+    padding-left: 1em;
+    padding-right: 1em;
+    border-radius: 25em;
+    border: 2em;
+}
+
+#back-to-top .material-symbols-outlined {
+    font-size: 1.8rem;
+    vertical-align: middle;
+}
+
+.creator-arrow .material-symbols-outlined {
+    font-size: 2rem
+}
+
+#report-btn .material-symbols-outlined {
+    font-size:2rem;
+}
+
+.number-funders {
+    font-size: 1.25rem;
+}
+
+.list-group-item.comment-item{
+    padding: 1rem 1.5rem;
+}
+
+.comment-avatar {
+    margin-left: 0;
+}
+
+
+.comment-text-content {
+    margin-top: 0;
+    overflow: hidden;
+}
+
+.comment-author{
+    display: inline-block;
+    margin-top: 3px;
+}
+
+.comment-message {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+    max-width: 100%;
+}
+
+.campaign-update-title {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.creator-side:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 0.5rem;
+}
+
+.organization-side:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 0.5rem;
+}
+
+

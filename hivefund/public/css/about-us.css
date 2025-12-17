@@ -1,0 +1,46 @@
+
+.text-primary-color {
+    color: #6a89cc;
+}
+
+.text-brand {
+    color: #1b3161;
+}
+
+.border-brand {
+    border-color: #6a89cc;
+}
+.about-hero-section {
+    background-color: #1b3161; 
+}
+
+
+.mission-section {
+    border-left-color: #6a89cc; 
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+}
+
+
+.card-hover-effect {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover-effect:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(106, 137, 204, 0.3); 
+}
+
+
+.btn-primary-color {
+    background-color: #6a89cc;
+    border-color: #6a89cc;
+    color: #ffffff;
+}
+
+.btn-primary-color:hover {
+    background-color: #1b3161;
+    border-color: #1b3161;
+    color: #6a89cc;
+}

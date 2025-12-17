@@ -1,0 +1,56 @@
+#content {
+  padding: 1rem;
+  padding-top: 2rem;
+}
+
+#content > article {
+    padding: 2em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    border: solid rgba(207, 205, 205, 0.5) 
+}
+
+.user-card {
+  width: 10em;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px; 
+  background-color: #f9f9f9; 
+  text-align: center; 
+
+  header {
+    margin-bottom: 10px;
+  }
+
+  section {
+    padding: 0;
+  }
+}
+
+
+.user-card-photo {
+  width: 100px;
+  height: 100px; 
+  border-radius: 50%; 
+  object-fit: cover;
+  display: block; 
+  margin: 0 auto; 
+}
+
+
+.user-card-name {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+.user-card-link {
+  color: #333; 
+  text-decoration: none; 
+  font-weight: bold;
+}
+
+#content {
+  margin-left: 5em;
+  margin-right: 5em;
+}
+

@@ -1,0 +1,10 @@
+#content {
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-top: 1.5rem;
+}
+
+.table-wrapper {
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
